@@ -1,0 +1,6 @@
+__pycache__/
+*.pyc
+ohlcv_cache/
+*_state.json
+*_trades.csv
+.env
